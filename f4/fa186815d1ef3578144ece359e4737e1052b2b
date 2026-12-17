@@ -1,0 +1,21 @@
+foundry.lock
+  s_01e2846b334792::t_73f7db0a17f441 6
+lib/solidity-utils
+  s_01e2846b334792::t_fecb646779662c 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "f4fa186815d1ef3578144ece359e4737e1052b2b",
+  "prompts": {},
+  "sessions": {
+    "s_01e2846b334792": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "edb07ebc-7716-4352-8aff-e47cf1f1d53d",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "DhairyaSethi <55102840+DhairyaSethi@users.noreply.github.com>"
+    }
+  }
+}
